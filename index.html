@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Painting | Flawless Finishes Redefined</title>
+  <meta name="description" content="Luxury high-gloss finishes, bathroom renovations, door restoration and full transformations. We are your compass in the world of renovation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <img src="WhatsApp Image 2026-03-17 at 5.36.00 PM.jpeg" alt="Global Painting" class="nav-logo-img">
+      </div>
+      <div class="nav-links">
+        <a href="#manifesto">Philosophy</a>
+        <a href="#services">Expertise</a>
+        <a href="#transformation-showcase">Portfolio</a>
+        <a href="#contact" class="nav-cta">Begin</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#manifesto">Philosophy</a>
+    <a href="#services">Expertise</a>
+    <a href="#transformation-showcase">Portfolio</a>
+    <a href="#contact">Begin</a>
+  </div>
+
+  <!-- ========== SECTION 1: HERO — Scroll-Driven 8 Frames ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-sticky">
+      <!-- 64 Frame images for smooth scroll animation -->
+      <div class="frame-container" id="frameContainer">
+        <canvas id="heroCanvas" class="frame-canvas"></canvas>
+        <div class="frame-overlay"></div>
+      </div>
+
+      <!-- Giant staggered hero text -->
+      <div class="hero-text-overlay">
+        <div class="hero-word hero-word--1" data-reveal="0.05">FLAWLESS</div>
+        <div class="hero-word hero-word--2" data-reveal="0.20">FINISHES</div>
+        <div class="hero-word hero-word--3" data-reveal="0.40">REDEFINED</div>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="frame-progress">
+        <div class="frame-progress-bar" id="progressBar"></div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" id="scrollIndicator">
+        <span class="scroll-indicator-text">Scroll to discover</span>
+        <div class="scroll-indicator-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: MANIFESTO — Editorial Text ========== -->
+  <section class="manifesto" id="manifesto">
+    <div class="manifesto-inner">
+      <div class="manifesto-text-col">
+        <p class="manifesto-text" id="manifestoText">
+          <span class="mw">We</span>
+          <span class="mw">don't</span>
+          <span class="mw">just</span>
+          <span class="mw upper">PAINT</span>
+          <span class="mw">&mdash;</span>
+          <span class="mw">we</span>
+          <span class="mw upper">SCULPT</span>
+          <span class="mw">surfaces</span>
+          <span class="mw">that</span>
+          <span class="mw upper">CAPTIVATE</span>
+          <span class="mw">your</span>
+          <span class="mw">senses,</span>
+          <span class="mw upper">FORGING</span>
+          <span class="mw">a</span>
+          <span class="mw">new</span>
+          <span class="mw">standard</span>
+          <span class="mw">of</span>
+          <span class="mw upper">BEAUTY</span>
+          <span class="mw">through</span>
+          <span class="mw upper">PRECISION,</span>
+          <span class="mw upper">VISION</span>
+          <span class="mw">and</span>
+          <span class="mw">unrivalled</span>
+          <span class="mw upper">CRAFT.</span>
+        </p>
+      </div>
+      <div class="manifesto-images">
+        <div class="manifesto-img manifesto-img--1 parallax-img" data-speed="0.08">
+          <img src="img-highgloss-process.jpg" alt="Artisan applying high-gloss finish on door">
+        </div>
+        <div class="manifesto-img manifesto-img--2 parallax-img" data-speed="-0.05">
+          <img src="img-highgloss-result.jpg" alt="Mirror-like high-gloss door finish">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: FLIP GALLERY — Portfolio ========== -->
+  <section class="flip-section" id="transformation-showcase">
+    <div class="flip-section-inner">
+      <div class="flip-section-text reveal-up">
+        <span class="section-tag section-tag--light">Reformation</span>
+        <h2 class="flip-section-title">FROM RAW<br>TO <em>flawless</em></h2>
+      </div>
+      <div class="flip-wrapper">
+        <div class="flip-border">
+          <div class="flip-gallery" id="flipGallery">
+            <div class="flip-top flip-unite"></div>
+            <div class="flip-bottom flip-unite"></div>
+            <div class="flip-overlay-top flip-unite"></div>
+            <div class="flip-overlay-bottom flip-unite"></div>
+          </div>
+          <div class="flip-nav">
+            <button type="button" class="flip-btn" id="flipPrev" aria-label="Previous">&#8249;</button>
+            <span class="flip-counter" id="flipCounter">1 / 5</span>
+            <button type="button" class="flip-btn" id="flipNext" aria-label="Next">&#8250;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: SERVICES — Our Expertise ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header reveal-up">
+        <span class="section-tag">Our Expertise</span>
+        <h2 class="section-title-massive">WHAT WE <em>master</em></h2>
+      </div>
+      <div class="services-list">
+        <div class="service-row reveal-up">
+          <span class="service-number">01</span>
+          <div class="service-info">
+            <h3 class="service-name"><span class="upper">HIGH GLOSS</span> Finishes</h3>
+            <p class="service-desc">Mirror-like surfaces that redefine luxury. Every reflection tells a story of meticulous craftsmanship and obsessive attention to detail.</p>
+          </div>
+          <div class="service-img"><img src="img-highgloss-detail.jpg" alt="High gloss door detail"></div>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-row reveal-up" style="transition-delay:0.1s">
+          <span class="service-number">02</span>
+          <div class="service-info">
+            <h3 class="service-name"><span class="upper">INTERIOR</span> Painting</h3>
+            <p class="service-desc">Where sophistication meets every wall. We transform interiors into spaces that make you feel something extraordinary.</p>
+          </div>
+          <div class="service-img"><img src="img-interior-art.jpg" alt="Interior painting with art"></div>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-row reveal-up" style="transition-delay:0.2s">
+          <span class="service-number">03</span>
+          <div class="service-info">
+            <h3 class="service-name"><span class="upper">DOOR</span> Restoration</h3>
+            <p class="service-desc">Feel the paradise of a perfect surface. We restore doors to their original glory and beyond, creating tactile perfection you can't stop touching.</p>
+          </div>
+          <div class="service-img"><img src="img-highgloss-result.jpg" alt="Restored door with mirror finish"></div>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-row reveal-up" style="transition-delay:0.3s">
+          <span class="service-number">04</span>
+          <div class="service-info">
+            <h3 class="service-name"><span class="upper">STAIN</span> Technique</h3>
+            <p class="service-desc">Molecular heat infusion for chromatic depth. Our proprietary stain technique with heat creates rich, dimensional color that lives and breathes.</p>
+          </div>
+          <div class="service-img"><img src="img-stain-stairs.jpg" alt="Stained stairs with white walls"></div>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-row reveal-up" style="transition-delay:0.4s">
+          <span class="service-number">05</span>
+          <div class="service-info">
+            <h3 class="service-name"><span class="upper">FULL</span> Renovations</h3>
+            <p class="service-desc">Complete metamorphosis, guided by us. From confusion to clarity, we orchestrate every detail of your space's total transformation.</p>
+          </div>
+          <div class="service-img"><img src="img-teamwork.jpg" alt="Full team renovation in progress"></div>
+          <div class="service-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: PHILOSOPHY — Follow My Lead ========== -->
+  <section class="philosophy" id="philosophy">
+    <div class="philosophy-inner">
+      <div class="philosophy-content reveal-up">
+        <span class="section-tag section-tag--light">Our Philosophy</span>
+        <h2 class="philosophy-title">FOLLOW <em>my</em> LEAD</h2>
+        <p class="philosophy-text">Lost in the chaos of renovation? We are your <span class="gold">COMPASS</span>. Your <span class="gold">GPS</span>. From confusion to <span class="gold">BEAUTY</span> &mdash; follow our lead.</p>
+        <p class="philosophy-sub">Every surface we touch becomes a testament to what happens when vision meets precision. When craft meets obsession. When you trust the process.</p>
+      </div>
+      <div class="philosophy-accent parallax-img" data-speed="0.06">
+        <img src="img-proceso-miami.jpg" alt="Artisan painting in luxury Miami mansion">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7: SHINY TEXT BANNER ========== -->
+  <section class="shiny-section">
+    <div class="shiny-text-wrap">
+      <h2 class="shiny-text">Global Painting</h2>
+      <p class="shiny-subtitle">Where vision meets perfection</p>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7: TRUST MARQUEE ========== -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Premium Quality</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Licensed &amp; Insured</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1"/></svg> High Gloss Specialists</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg> 500+ Transformations</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Tactile Perfection</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Premium Quality</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Licensed &amp; Insured</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1"/></svg> High Gloss Specialists</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg> 500+ Transformations</span>
+      <span class="marquee-dot"></span>
+      <span class="marquee-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Tactile Perfection</span>
+      <span class="marquee-dot"></span>
+    </div>
+  </div>
+
+  <!-- ========== ZOOM PARALLAX GALLERY ========== -->
+  <section class="zoom-parallax" id="zoomParallax">
+    <div class="zoom-sticky">
+      <div class="zoom-mosaic">
+        <div class="zm zm--a"><img src="mosaico-018.jpg" alt="Elegant hallway"></div>
+        <div class="zm zm--b"><img src="mosaico-022.jpg" alt="Team on scaffolding"></div>
+        <div class="zm zm--c"><img src="mosaico-051.jpg" alt="Luxury bedroom"></div>
+        <div class="zm zm--d zm--hero"><img src="mosaico-016.jpg" alt="Artisan painting"></div>
+        <div class="zm zm--e"><img src="mosaico-053.jpg" alt="Kitchen renovation"></div>
+        <div class="zm zm--f"><img src="mosaico-019.jpg" alt="Modern interior"></div>
+        <div class="zm zm--g"><img src="mosaico-007.jpg" alt="Artistic painting detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 8: STATS ========== -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-target="500">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Projects Completed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal-up" style="transition-delay:0.15s">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-suffix">Years</span>
+          <span class="stat-label">of Excellence</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item reveal-up" style="transition-delay:0.3s">
+          <span class="stat-number" data-target="100">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VIDEO SCROLL ZOOM ========== -->
+  <section class="video-scroll" id="videoScroll">
+    <div class="video-scroll-sticky">
+      <div class="video-scroll-bg-title">
+        <span class="video-bg-line">REAL</span>
+        <span class="video-bg-line video-bg-line--accent"><em>transformations</em></span>
+      </div>
+      <div class="video-scroll-wrapper" id="videoWrapper">
+        <video autoplay loop muted playsinline>
+          <source src="finish-video.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 9: CONTACT — Begin Your Transformation ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-header reveal-up">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title-massive">BEGIN YOUR <em>transformation</em></h2>
+        <p class="contact-subtitle">Every masterpiece begins with a conversation.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left reveal-up">
+          <p class="contact-text">Tell us about your vision. Whether it's a single room or an entire property, we'll guide you from confusion to beauty.</p>
+          <div class="contact-actions">
+            <a href="https://wa.me/1XXXXXXXXXX" class="btn btn-whatsapp" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp Us
+            </a>
+            <a href="tel:+1XXXXXXXXXX" class="btn btn-outline-light">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              Call Now
+            </a>
+          </div>
+        </div>
+        <div class="contact-right reveal-up" style="transition-delay:0.15s">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" name="phone" placeholder="Phone Number" required>
+            </div>
+            <div class="form-group">
+              <input type="email" name="email" placeholder="Email Address">
+            </div>
+            <div class="form-group">
+              <select name="service">
+                <option value="" disabled selected>Select Service</option>
+                <option>High Gloss Finishes</option>
+                <option>Bathroom Renovation</option>
+                <option>Door Restoration</option>
+                <option>Stain Technique</option>
+                <option>Full Renovation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea name="message" placeholder="Tell us about your vision..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full">Begin Your Transformation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 10: FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="WhatsApp Image 2026-03-17 at 5.36.00 PM.jpeg" alt="Global Painting" class="footer-logo">
+          <p>Luxury painting and finishing services. Transforming spaces into masterpieces since 2010.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <a href="#manifesto">Philosophy</a>
+          <a href="#services">Expertise</a>
+          <a href="#transformation-showcase">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <a href="#services">High Gloss Finishes</a>
+          <a href="#services">Bathroom Sanctuaries</a>
+          <a href="#services">Door Restoration</a>
+          <a href="#services">Stain Technique</a>
+          <a href="#services">Full Renovations</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <a href="tel:+1XXXXXXXXXX">+1 (XXX) XXX-XXXX</a>
+          <a href="mailto:info@globalpainting.com">info@globalpainting.com</a>
+          <p class="footer-address">South Florida &amp; Surrounding Areas</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Global Painting. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/1XXXXXXXXXX" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
